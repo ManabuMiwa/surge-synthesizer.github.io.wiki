@@ -4,3 +4,7 @@
 ## Correcting wording inconsistencies
 * "Surge" and "Surge XT" -> "Surge XT"
 * "Folders" and "Directories" -> "Folders (フォルダー)"
+
+## Glossary
+* Patch -> パッチ
+* Wavetable -> 波形テーブル
