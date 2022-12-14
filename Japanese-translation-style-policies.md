@@ -7,4 +7,4 @@
 
 ## Glossary
 * Patch -> パッチ
-* Wavetable -> 波形テーブル
+* Wavetable -> ウェーブテーブル
